@@ -1,0 +1,26 @@
+# Django
+*.pyc
+__pycache__/
+*.sqlite3
+.env
+*.log
+media/
+venv/
+
+# Next.js
+.next/
+node_modules/
+.env.local
+.env
+*.log
+.next/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
